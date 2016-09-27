@@ -10,6 +10,8 @@ Die Bezahlung erfolgt nur vor Ort in bar.
 
 # Datenbank
 Diese hat die Aufgabe, alle eingehenden Bestellungen zu verwalten, sowie alle Zutaten und fertigen Gerichte und Menüs zu speichern.
+
+
 ## Beispiel
               ### DB-Table: Ingredients
                   1   Rindfleisch    1,50€

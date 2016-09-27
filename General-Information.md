@@ -1,4 +1,4 @@
-![Project Setup](https://drive.google.com/file/d/0B7DzKX1TubxFcDcwZmtHLW52RXM/view?usp=sharing)Welcome to the 5A_BSD_Lieferservice wiki!
+Welcome to the 5A_BSD_Lieferservice wiki!
 
 # Java
 Mit Java soll die Android Applikation erstellt werden. Mit dieser wird es später möglich sein, sich Gerichte und ganze Menüs nach belieben zusammenstellen zu können. Es existieren auch vorgefertigte Menüs und Gerichte die dann nur noch bestellt werden müssen.

@@ -16,7 +16,7 @@ Diese hat die Aufgabe, alle eingehenden Bestellungen zu verwalten, sowie alle Zu
                   2   Wokgemüse      2,60€
                   ...
  
-              ### DB-Table: Dishes
+              ### DB-Table: Delivery
                   M1  Rindfleisch    1,50€   Musterstraße 6    Herr Mustermann
                   M1  Wokgemüse      2,60€   Musterstraße 6    Herr Mustermann
                   M2  Wokgemüse      2,60€   Musterweg 57      Frau Musterfrau

@@ -1,27 +1,14 @@
 Welcome to the 5A_BSD_Lieferservice wiki!
 
-# Java
-Mit Java soll die Android Applikation erstellt werden. Mit dieser wird es später möglich sein, sich Gerichte und ganze Menüs nach belieben zusammenstellen zu können. Es existieren auch vorgefertigte Menüs und Gerichte die dann nur noch bestellt werden müssen.
 
-## User
-Ein User kann Ware bestellen.(Ob Registrierung notwendig oder nicht muss noch evaluiert werden)
-Er gibt dazu eine gewünschte Lieferadresse ein und einen Namen, auf denjenigen die Bestellung dann lautet.
-Die Bezahlung erfolgt nur vor Ort in bar.
+#Generelle Aufgabenstellung 
+Ziel ist die Entwicklung eines Lieferservices, bei dem sich Kunden selbst Gerichte zusammenstellen können, aber auch bereits zusammengestellte Gerichte oder Menüs bestellen können. Im Folgenden werden die Funktionalitäten beschrieben:
 
-# Datenbank
-Diese hat die Aufgabe, alle eingehenden Bestellungen zu verwalten, sowie alle Zutaten und fertigen Gerichte und Menüs zu speichern.
+##Speisekartenverwaltung
+Speisen und Getränke können von Mitarbeitern des Restaurants hinzugefügt, gelöscht und geändert werden. Dies wird über eine Java-FX-Anwendung realisiert.
 
+##Bestellungen
+Kunden können sich entweder auf einer Java-FX-Anwendung oder auf der Android-App einloggen bzw. registrieren und dann Bestellungen tätigen.
 
-## Beispiel
-              ### DB-Table: Ingredients
-                  1   Rindfleisch    1,50€
-                  2   Wokgemüse      2,60€
-                  ...
- 
-              ### DB-Table: Delivery
-                  M1  Rindfleisch    1,50€   Musterstraße 6    Herr Mustermann
-                  M1  Wokgemüse      2,60€   Musterstraße 6    Herr Mustermann
-                  M2  Wokgemüse      2,60€   Musterweg 57      Frau Musterfrau
-
-# C-Sharp
-Mit C-Sharp soll eine Desktopanwendung realisiert werden, die dem Administrator die Möglichkeit bietet, neue Gerichte, Menüs oder Zutaten einzufügen, etc.
+##Lieferung
+Die Lieferanten können sich auf einer WPF-Anwendung einloggen und bekommen dann die, ihnen zugewiesenen Bestellungen aufgelistet. Diese werden abgearbeitet und für die jeweilig nächste Bestellung wird der kürzeste Lieferweg auf der GUI angezeigt.

@@ -1,7 +1,7 @@
 Welcome to the 5A_BSD_Lieferservice wiki!
 
 
-#Generelle Aufgabenstellung 
+#Aufgabenstellung 
 Ziel ist die Entwicklung eines Lieferservices, bei dem sich Kunden selbst Gerichte zusammenstellen können, aber auch bereits zusammengestellte Gerichte oder Menüs bestellen können. Im Folgenden werden die Funktionalitäten beschrieben:
 
 ##Speisekartenverwaltung

@@ -8,13 +8,13 @@ Im ersten Schritt wird die Datenbankverbindung bei den FX-Anwendungen mit JDBC, 
 
 #Schritt 2
 
-![Schritt 2](https://www.dropbox.com/s/0r1mlvkoxebyxiz/Architektur2.png?dl=0)
+![Schritt 2](http://i.imgur.com/ojAvMur.png)
 
 
 Im zweiten Schritt wird der Datenbankzugriff durch ein Web-Service ermöglicht.
 
 #Ziel
 
-![Schritt 3](https://lh6.googleusercontent.com/57N9WnHMdxsuJoI9d5hRl-PuKlEvhlFJiaR0Ush2RG14XA1StRRDj_1bg5M0GWksiV-Q6OIAa-D_pro=w1366-h638)
+![Schritt 3](http://i.imgur.com/0XlovpE.png)
 
 Im letzten Schritt wird zusätzlich zur FX-Anwendung für das Bestellen eine Android-App entwickelt. Außerdem wird eine Oracle-Dokumentenverwaltung für die Rechnungslegung der Lieferungen erweitert.

@@ -8,7 +8,7 @@ Im ersten Schritt wird die Datenbankverbindung bei den FX-Anwendungen mit JDBC, 
 
 #Schritt 2
 
-![Schritt 2](https://lh6.googleusercontent.com/_1kJrNJ2g4u8waQIgGxk8EfTDBdPvnbvhSciR9TGu_ROS573B2jTIAgkF6TQeJsGRorrNjfUOGYsT1M=w1366-h638)
+![Schritt 2](https://www.dropbox.com/s/0r1mlvkoxebyxiz/Architektur2.png?dl=0)
 
 
 Im zweiten Schritt wird der Datenbankzugriff durch ein Web-Service ermöglicht.

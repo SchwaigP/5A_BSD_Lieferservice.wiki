@@ -17,5 +17,4 @@ Im zweiten Schritt wird der Datenbankzugriff durch ein Web-Service ermöglicht.
 
 ![Schritt 3](https://lh6.googleusercontent.com/57N9WnHMdxsuJoI9d5hRl-PuKlEvhlFJiaR0Ush2RG14XA1StRRDj_1bg5M0GWksiV-Q6OIAa-D_pro=w1366-h638)
 
-
 Im letzten Schritt wird zusätzlich zur FX-Anwendung für das Bestellen eine Android-App entwickelt. Außerdem wird eine Oracle-Dokumentenverwaltung für die Rechnungslegung der Lieferungen erweitert.

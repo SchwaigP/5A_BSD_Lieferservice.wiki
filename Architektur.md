@@ -1,7 +1,7 @@
 #Schritt 1
 
 
-![Schritt 1](https://lh3.googleusercontent.com/XbwEF5aw2LsutPhRhNxodras0YVoMmTnUT95A8HDUiTQ44Eg46S6-IJ4edi1RWf7tLKCRPhkwZKnZfs=w1366-h638)
+![Schritt 1](https://www.dropbox.com/scl/fi/qoahytbiaoiu5vhobu4fi?oref=e&sm=1)
 
 
 Im ersten Schritt wird die Datenbankverbindung bei den FX-Anwendungen mit JDBC, bei der WPF-Anwendung mit OLE-DB realisiert. 

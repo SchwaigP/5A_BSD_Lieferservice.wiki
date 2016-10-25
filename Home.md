@@ -15,8 +15,8 @@ Hier könnte Ihre Werbung stehen
 
   **Arbeitspakete**
 
-           Java-FX für Admin: Bernsteiner
-           Java-FX für Anmeldung/Registrierung: Angermann
+           Java-FX für Admin: Angermann
+           Java-FX für Anmeldung/Registrierung: Bernsteiner
            C# für Lieferanten: Schwaiger
 
 ## 20.12.2016

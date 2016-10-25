@@ -13,35 +13,44 @@ Hier könnte Ihre Werbung stehen
 ## 22.11.2016
         C# Prototyp und Java-FX Prototyp erstellt
 
-  ### Arbeitspakete
+  **Arbeitspakete**
+
            Java-FX für Admin: Bernsteiner
            Java-FX für Anmeldung/Registrierung: Angermann
            C# für Lieferanten: Schwaiger
+
 ## 20.12.2016
         Knowledge über Android und Webservices erlernt;C# und FX Anwendungen fertiggestellt
 
-  ### Arbeitspakete
+  **Arbeitspakete**
+
         Android: Bernsteiner/Angermann/Schwaiger
         Java-FX für Anmeldung/ Registrierung: Schwaiger
         Java-FX für Admin: Angermann
         C# für Lieferanten: Bernsteiner
+
 ## 17.01.2017
         Android Prototyp für die User-Anwendung & FX-Applikation für Kunden
   
-  ### Arbeitspakete
+  **Arbeitspakete**
+
         Android: Bernsteiner & Schwaiger
         Java-FX für Kunden: Angermann
+
 ## 21.02.2017
         C# und FX Anwendungen: Bug-Fixes; Implementierung WebService
 
-  ### Arbeitspakete
+  **Arbeitspakete**
+
         C# Bugfixes: Schwaiger
         FX-Anwendungen Bugfixes: Bernsteiner & Angermann
         Webservice: Angermann/Bernsteiner/Schwaiger
+
 ## 15.03.2017
         Android App fertiggestellt; Web-Service implementiert
 
-  ### Arbeitspakete
+  **Arbeitspakete**
+
        Android: Angermann/Bernsteiner/Schwaiger
        Webservice: Angermann/Bernsteiner/Schwaiger
 

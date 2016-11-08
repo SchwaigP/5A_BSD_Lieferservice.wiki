@@ -8,7 +8,7 @@ Hier könnte Ihre Werbung stehen
 
 ## 25.10.2016
         MockUp's und Tabellen der DB erstellt
-## 01.11.2016
+## 08.11.2016
         DB-Tabellen mit Daten gefüttert
 ## 22.11.2016
         C# Prototyp und Java-FX Prototyp erstellt

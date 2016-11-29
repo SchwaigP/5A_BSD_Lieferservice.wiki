@@ -1,0 +1,52 @@
+# Statusbericht 29.11.2016
+## Erledigt:
+•	Registrierung von Kunden
+•	Einfügen von Zutaten 
+•	Anzeigen von Lieferungen und karten via Google Maps
+## Zu erledigen:
+•	Login für Lieferanten fertigstellen
+•	Einfügen von Menüs und Gerichten
+•	Testen von verschiedenen „Look and feels“ der  Kundenoberfläche
+
+
+# Statusbericht 15.11.2016
+## Erledigt:
+•	Anmelde-GUI erstellt
+•	Mock-ups komplett
+•	C# - Entwurf erstellt
+•	Admin – GUI Entwurf erstellt
+
+## Zu erledigen
+•	Datenbankanbindung (JDBC, OLEDB)
+•	User – GUI
+•	Admin – GUI 
+•	C#: Anzeigen der Standort auf Google Maps
+
+
+# Statusbericht 08.11.2016
+## Erledigt  
+•	Datenmodell aufgelöst 
+•	Tabellen erstellt 
+•	Tabellen mit Daten gefüttert 
+•	50% des FX-Prototyps für Anmeldung und Registrierung    
+•       Anfänge der C#-Anwendung für Lieferanten
+
+## Zu erledigen 
+•	Erstellung Prototyp JavaFX für die generelle Verwaltung (Admin) 
+•	Erstellung Prototyp JavaFX für die Kunden (Bestellungen) 
+•	Fertigstellung Prototyp JavaFX für Anmeldung und Registrierung 
+•	Erstellung Prototyp C#-Anwendung für Lieferanten
+
+
+# Statusbericht 25.10.2016
+## Erledigt 
+•	Datenmodell
+•	Tabellen erstellt
+•	Mock-ups gezeichnet
+•	Meilensteine definiert
+
+##  Zu erledigen
+•	Erstellung Prototyp JavaFX für die generelle Verwaltung (Admin)
+•	Erstellung Prototyp JavaFX für die Kunden (Bestellungen)
+•	Erstellung Prototyp JavaFX für Anmeldung und Registrierung
+•	Erstellung Prototyp C#-Anwendung für Lieferanten

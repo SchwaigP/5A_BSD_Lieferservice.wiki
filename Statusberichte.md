@@ -1,3 +1,12 @@
+# Statusbericht 06.12.2016
+## Erledigt:
+•	Login für Lieferant fertiggestellt
+•	Löschen von erfüllten Lieferungen
+•	Einfügen von Menüs und Gerichten
+•	Anzeigen von Gerichten und Menüs
+## Zu erledigen:
+•	Übergabe der Prototypen an den nächsten Programmierer
+•	Warenkorb erstellen
 # Statusbericht 29.11.2016
 ## Erledigt:
 •	Registrierung von Kunden

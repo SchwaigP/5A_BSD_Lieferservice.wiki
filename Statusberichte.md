@@ -7,6 +7,7 @@
 ## Zu erledigen:
 •	Übergabe der Prototypen an den nächsten Programmierer
 •	Warenkorb erstellen
+•	optische Verbesserungen
 # Statusbericht 29.11.2016
 ## Erledigt:
 •	Registrierung von Kunden

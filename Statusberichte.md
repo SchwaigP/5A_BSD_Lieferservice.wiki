@@ -1,3 +1,11 @@
+# Statusbericht 13.12.2016
+## Erledigt:
+•	Detailanzeige von Gerichten
+•	Anzeigen und Einfügen von Gerichten etc.
+## Zu erledigen:
+•	Bug-Fixing
+•	Logikoptimierungen
+•	GoogleMaps einbauen
 # Statusbericht 06.12.2016
 ## Erledigt:
 •	Login für Lieferant fertiggestellt

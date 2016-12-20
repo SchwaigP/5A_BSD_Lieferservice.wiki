@@ -1,3 +1,11 @@
+# Statusbericht 20.12.2016
+## Erledigt:
+•	"Löschen" von gelieferten Bestellungen
+•	Codeoptimierungen
+## Zu erledigen:
+•	Rechnungslegung
+•	Lieferung zu erledigt (in DB)
+•	GoogleMaps einbauen
 # Statusbericht 13.12.2016
 ## Erledigt:
 •	Detailanzeige von Gerichten

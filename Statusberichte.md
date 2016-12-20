@@ -6,6 +6,7 @@
 •	Rechnungslegung
 •	Lieferung zu erledigt (in DB)
 •	GoogleMaps einbauen
+•	Preisberechnung mit Gerichten und Zutaten
 # Statusbericht 13.12.2016
 ## Erledigt:
 •	Detailanzeige von Gerichten

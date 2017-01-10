@@ -1,3 +1,11 @@
+# Statusbericht 10.01.2017
+## Erledigt:
+•	JavaScript-Funktionen für Google Maps
+•	Preisberechnung mit Gerichten und Zutaten
+•	Lieferung zu "ErledigteLieferung" (DB)
+## Zu erledigen:
+•	Rechnungslegung
+•	JavaScript einbauen
 # Statusbericht 20.12.2016
 ## Erledigt:
 •	"Löschen" von gelieferten Bestellungen

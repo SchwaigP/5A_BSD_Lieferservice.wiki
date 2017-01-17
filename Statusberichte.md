@@ -1,3 +1,13 @@
+# Statusbericht 17.01.2017
+## Erledigt:
+* JavaScript-Funktionen eingebaut
+* DB umgebaut
+* richtiger Preis bei Bestellung ermitteln (Prozedur/Trigger)
+## in Arbeit:
+* WebServices
+* Android-GUIs 
+
+
 # Statusbericht 10.01.2017
 ## Erledigt:
 •	JavaScript-Funktionen für Google Maps

@@ -1,8 +1,14 @@
+# Statusbericht 31.01.2017
+## Erledigt:
+• Database-Improvement
+## In Arbeit:
+• Android-GUIs
+• Webservices
 # Statusbericht 24.01.2017
 ## In Arbeit:
-•	Android-GUIs
-•	Webservices
-•	Database-Improvement
+• Android-GUIs
+• Webservices
+• Database-Improvement
 # Statusbericht 17.01.2017
 ## Erledigt:
 * JavaScript-Funktionen eingebaut

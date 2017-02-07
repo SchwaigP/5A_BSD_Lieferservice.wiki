@@ -1,3 +1,7 @@
+# Statusbericht 07.02.2017
+## In Arbeit:
+• Android-GUIs
+• Android-WebServices
 # Statusbericht 31.01.2017
 ## Erledigt:
 • Database-Improvement

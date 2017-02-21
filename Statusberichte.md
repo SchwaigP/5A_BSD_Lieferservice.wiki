@@ -1,3 +1,9 @@
+# Statusbericht 21.02.2017
+## In Arbeit:
+• Android-GUIs
+• Android-WebServices
+## Erledigt:
+• DB-Prozeduren für Bestellung
 # Statusbericht 07.02.2017
 ## In Arbeit:
 • Android-GUIs

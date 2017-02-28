@@ -1,3 +1,7 @@
+# Statusbericht 28.02.2017
+## In Arbeit:
+• Android-GUIs
+• Webservice
 # Statusbericht 21.02.2017
 ## In Arbeit:
 • Android-GUIs
